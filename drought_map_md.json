@@ -1,8 +1,8 @@
 {
-  "map_date": "20261124",
-  "valid": "2026-11-24",
+  "map_date": "20261201",
+  "valid": "2026-12-01",
   "file": "drought_map_md.png",
-  "source_url": "https://droughtmonitor.unl.edu/data/png/20261124/20261124_MD_trd.png",
+  "source_url": "https://droughtmonitor.unl.edu/data/png/20261201/20261201_MD_trd.png",
   "credit": "U.S. Drought Monitor, a joint product of the National Drought Mitigation Center at UNL, USDA and NOAA",
-  "fetched_et": "2026-11-26T04:36:11-05:00"
+  "fetched_et": "2026-12-03T09:08:50-05:00"
 }
