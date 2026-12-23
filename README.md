@@ -34,7 +34,7 @@ history, trends, and charts.
 |---|--------|----------|
 | 1 | Weather Underground station **KMDPOOLE58** | Current conditions, actual rain totals, yesterday's daily summary |
 | 2 | Open-Meteo | Soil temps (0cm/6cm), precip forecast, sunrise/sunset. Asked by rdbf-app's Worker from the farm's Cloudflare account and passed to the run; the run asks directly (three tries) if none arrives. `data_integrity.open_meteo_via` says which. |
-| 3 | NWS Alerts (api.weather.gov) | Active weather alerts (test messages filtered out) |
+| 3 | NWS (api.weather.gov) | Active weather alerts (test messages filtered out); the forecaster's own words; and, since 2026-12-23, the 3-day outlook's highs and lows, with frost and freeze judged on the low less 3°F (`FARM_LOW_ALLOWANCE_F`; the owner's choice from `forecast_bias_review_2026-12-23.md`). Open-Meteo fills a day the NWS gives no figure for, and each day says which (`temp_max_source`, `temp_min_source`) |
 | 4 | currentuvindex.com | Hourly UV forecast (converted UTC → Eastern) |
 | 5 | US Drought Monitor | County drought status, FIPS 24031 (Montgomery Co MD) |
 

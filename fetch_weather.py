@@ -525,7 +525,8 @@ def get_nws_forecast():
     to something invented.
     """
     out = {"source": "api.weather.gov", "period": None, "short": None,
-           "detailed": None, "temp_f": None, "is_daytime": None, "next": None}
+           "detailed": None, "temp_f": None, "is_daytime": None, "next": None,
+           "days": {}}
     headers = {"Accept": "application/geo+json"}
     point = fetch_json(f"https://api.weather.gov/points/{LAT},{LON}", headers=headers)
     url = ((point or {}).get("properties") or {}).get("forecast")
@@ -535,6 +536,7 @@ def get_nws_forecast():
     periods = ((data or {}).get("properties") or {}).get("periods") or []
     if not periods:
         return out
+    out["days"] = nws_daily_temps(periods)
     now, nxt = periods[0], (periods[1] if len(periods) > 1 else None)
     out.update(period=now.get("name"), short=now.get("shortForecast"),
                detailed=now.get("detailedForecast"), temp_f=now.get("temperature"),
@@ -544,6 +546,33 @@ def get_nws_forecast():
                        "detailed": nxt.get("detailedForecast"),
                        "temp_f": nxt.get("temperature")}
     return out
+
+
+def nws_daily_temps(periods):
+    """{date: {"high", "low"}} from the NWS's 12-hour periods.
+
+    A day's high is its daytime period; its low is the night period that ends
+    that morning, so a night that starts after noon belongs to the next day.
+    This is exactly how forecast_log.py's parse_nws scores the NWS, so the
+    3-day outlook shows what forecast_bias_review_2026-12-23.md measured.
+    """
+    days = {}
+    for p in periods:
+        try:
+            start = datetime.fromisoformat(p["startTime"]).astimezone(TZ)
+        except Exception:
+            continue
+        t = p.get("temperature")
+        if not isinstance(t, (int, float)) or isinstance(t, bool):
+            continue
+        if str(p.get("temperatureUnit", "F")).upper() == "C":
+            t = t * 9 / 5 + 32
+        if p.get("isDaytime"):
+            days.setdefault(start.date().isoformat(), {"high": None, "low": None})["high"] = t
+        else:
+            d = start.date() if start.hour < 12 else start.date() + timedelta(days=1)
+            days.setdefault(d.isoformat(), {"high": None, "low": None})["low"] = t
+    return days
 
 
 # ── 3. NWS Alerts ────────────────────────────────────────────────────────────
@@ -1182,11 +1211,30 @@ def build_hourly_ahead(om, now_local):
 
 
 # ── 3-day forecast summary ───────────────────────────────────────────────────
-def build_forecast_3day(forecast_days, now_local):
+# The farm's lows run colder than any forecast's: in the 32 days reviewed in
+# forecast_bias_review_2026-12-23.md, every source's lows were 2-4°F warm, and
+# the farm froze on 17 nights of which the NWS's next-day low caught 11, or 16
+# with 3°F taken off (one false alarm). The owner, 2026-12-23, choosing from
+# those numbers: "NWS plus colder lows". A preference with its number, measured
+# on the month it was chosen from; frost and freeze are judged on the low less
+# this, and the low itself is shown as forecast.
+FARM_LOW_ALLOWANCE_F = 3
+
+
+def build_forecast_3day(forecast_days, now_local, nws_days=None):
     """Surface the next 3 days for near-term farm decisions: precip, wind,
     frost/freeze. Reports raw numbers only — no 'good spray day' judgments;
-    the operator decides. Frost <= 36F, freeze <= 32F (air temp min)."""
-    out = {"window": "next 3 days", "source": "Open-Meteo",
+    the operator decides. Frost <= 36F, freeze <= 32F, on the low less
+    FARM_LOW_ALLOWANCE_F.
+
+    Highs and lows are the NWS's where it gives one for the day (since
+    2026-12-23, the owner's choice); otherwise Open-Meteo's, and each day says
+    which in temp_max_source / temp_min_source. Rain and wind stay
+    Open-Meteo's: the NWS's periods carry no rain amount."""
+    nws_days = nws_days or {}
+    out = {"window": "next 3 days",
+           "source": "NWS highs and lows (Open-Meteo where the NWS gives none); Open-Meteo rain and wind",
+           "farm_low_allowance_f": FARM_LOW_ALLOWANCE_F,
            "days": [], "precip_total_in": None,
            "any_frost": False, "any_freeze": False, "max_wind_gust_mph": None,
            "narrative": None}
@@ -1200,9 +1248,12 @@ def build_forecast_3day(forecast_days, now_local):
     precip_seen = False
     gusts = []
     for d in upcoming:
-        tmin = d.get("temp_min_f")
-        frost = tmin is not None and tmin <= 36
-        freeze = tmin is not None and tmin <= 32
+        n = nws_days.get(d["date"]) or {}
+        tmax = n.get("high") if n.get("high") is not None else d.get("temp_max_f")
+        tmin = n.get("low") if n.get("low") is not None else d.get("temp_min_f")
+        frost_low = None if tmin is None else tmin - FARM_LOW_ALLOWANCE_F
+        frost = frost_low is not None and frost_low <= 36
+        freeze = frost_low is not None and frost_low <= 32
         if frost:
             out["any_frost"] = True
         if freeze:
@@ -1219,8 +1270,16 @@ def build_forecast_3day(forecast_days, now_local):
             "precip_type": d.get("precip_type"),
             "precip_in": p_in,
             "precip_prob_pct": d.get("precip_prob_pct"),
-            "temp_max_f": d.get("temp_max_f"),
+            "temp_max_f": tmax,
             "temp_min_f": tmin,
+            "temp_max_source": ("nws" if n.get("high") is not None
+                                else None if tmax is None else "open-meteo"),
+            "temp_min_source": ("nws" if n.get("low") is not None
+                                else None if tmin is None else "open-meteo"),
+            "om_temp_max_f": d.get("temp_max_f"),
+            "om_temp_min_f": d.get("temp_min_f"),
+            "frost_low_f": frost_low,
+            "farm_low_allowance_f": FARM_LOW_ALLOWANCE_F,
             "wind_max_mph": d.get("wind_max_mph"),
             "wind_gust_max_mph": g,
             "frost": frost,
@@ -1259,6 +1318,7 @@ def main():
     yesterday = wu_yesterday(wu_summaries, now_local)
     om = get_open_meteo(now_local)
     nws = get_nws_alerts()
+    nws_fc = get_nws_forecast()
 
     # Soil temperature: most recent non-null hourly reading + 7-day trend
     soil = {"source": "Open-Meteo", "surface_0cm_f": None, "depth_6cm_f": None,
@@ -1366,10 +1426,10 @@ def main():
         "soil_temperature": soil,
         "precipitation": precip,
         "forecast_daily": {"source": "Open-Meteo", "days": forecast_days},
-        "forecast_3day": build_forecast_3day(forecast_days, now_local),
+        "forecast_3day": build_forecast_3day(forecast_days, now_local, nws_fc.get("days")),
         "wind_today": wind_today,
         "nws_alerts": nws,
-        "nws_forecast": get_nws_forecast(),
+        "nws_forecast": nws_fc,
         "uv_index": uv,
         "hourly_ahead": build_hourly_ahead(om, now_local),
         "drought_status": drought,
