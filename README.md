@@ -57,6 +57,8 @@ a key, stored as a GitHub secret named `WU_API_KEY` — never in any file.
 | `station_readings.py` | Saves the farm station's own readings, about one every five minutes (temperature low, high and average in each, dew point, humidity, wind, rain), so "how long was it below freezing" is answered from the farm's station; run by the weather job (since 2026-11-25) | You (upload) |
 | `station_nights.py` | One row per night (noon to noon, named by its morning) from the 5-minute readings: the low and when, minutes at or below 32°F and at or below 28°F (the owner's hard-freeze line, 2026-11-25), the span below 32°F and when it thawed; run by the weather job | You (upload) |
 | `.github/workflows/backfill-readings.yml` | Fills earlier days' 5-minute readings from the station's history; manual only | You (upload) |
+| `review_forecast_bias.py` | Compares the ensemble forecasts' bias at the farm and at Dulles, the farm station against Dulles's official report, and each forecaster's error at the farm, over a span of days; prints, or writes a dated review with `--md` (since 2026-12-23) | You (upload) |
+| `forecast_bias_review_YYYY-MM-DD.md` | A dated run of that review, with its findings | Reference |
 | `score_forecasts.py` | Scores saved forecasts against the station, by lead time | You (upload) |
 | `backtest_open_meteo.py` | Scores archived model forecasts (Open-Meteo Previous Runs) against the station | You (upload) |
 | `.github/workflows/forecast-log.yml` | Runs the logger and scorer twice a day | You (upload) |
