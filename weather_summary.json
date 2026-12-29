@@ -1,27 +1,27 @@
 {
   "schema_version": "1.1",
-  "generated_et": "2026-12-29T04:36:01-05:00",
+  "generated_et": "2026-12-29T16:35:48-05:00",
   "run_type": "manual",
   "data_integrity": {
     "rules": "No estimated values. Missing data is null, never guessed. All times America/New_York.",
     "errors_this_run": [],
     "open_meteo_via": {
       "via": "rdbf-app Worker (Cloudflare)",
-      "fetched_at": "2026-12-29T04:35:53-05:00"
+      "fetched_at": "2026-12-29T16:35:40-05:00"
     }
   },
   "current_conditions": {
     "source": "KMDPOOLE58",
-    "temp_f": 40,
-    "humidity_pct": 78,
-    "dew_point_f": 34,
+    "temp_f": 43,
+    "humidity_pct": 75,
+    "dew_point_f": 36,
     "dew_point_band": "dry",
     "dew_point_source": "station",
-    "wind_mph": 5,
-    "wind_dir_deg": 275,
+    "wind_mph": 3,
+    "wind_dir_deg": 317,
     "precip_today_in": 0.0,
     "precip_rate_in_hr": 0.0,
-    "obs_time_local": "2026-12-29 04:35:54",
+    "obs_time_local": "2026-12-29 16:35:41",
     "dew_point_scale": {
       "units": "F",
       "source": "conventional dew-point comfort scale",
@@ -55,12 +55,12 @@
   },
   "soil_temperature": {
     "source": "Open-Meteo",
-    "surface_0cm_f": 36.7,
-    "depth_6cm_f": 38.7,
-    "reading_time_et": "2026-12-29 4:00 AM",
+    "surface_0cm_f": 43.2,
+    "depth_6cm_f": 44.1,
+    "reading_time_et": "2026-12-29 4:00 PM",
     "planting_threshold_f": 70,
     "threshold_reached_6cm": false,
-    "trend_7day": "steady"
+    "trend_7day": "warming"
   },
   "precipitation": {
     "type_today": "rain",
@@ -224,34 +224,34 @@
         "date": "2026-12-29",
         "weathercode": 53,
         "precip_type": "rain",
-        "precip_sum_mm": 3.2,
-        "precip_sum_in": 0.13,
-        "rain_sum_mm": 3.2,
-        "rain_sum_in": 0.13,
+        "precip_sum_mm": 2.9,
+        "precip_sum_in": 0.11,
+        "rain_sum_mm": 2.9,
+        "rain_sum_in": 0.11,
         "snowfall_sum_cm": 0.0,
         "precip_prob_pct": 82,
-        "temp_max_f": 45.0,
-        "temp_min_f": 36.3,
+        "temp_max_f": 45.3,
+        "temp_min_f": 38.3,
         "wind_max_mph": 18.8,
         "wind_gust_max_mph": 40.3,
-        "wind_dir_deg": 314,
+        "wind_dir_deg": 312,
         "wind_dir_compass": "NW"
       },
       {
         "date": "2026-12-30",
-        "weathercode": 55,
+        "weathercode": 53,
         "precip_type": "rain",
-        "precip_sum_mm": 2.2,
-        "precip_sum_in": 0.09,
-        "rain_sum_mm": 2.2,
-        "rain_sum_in": 0.09,
+        "precip_sum_mm": 0.7,
+        "precip_sum_in": 0.03,
+        "rain_sum_mm": 0.7,
+        "rain_sum_in": 0.03,
         "snowfall_sum_cm": 0.0,
-        "precip_prob_pct": 60,
-        "temp_max_f": 44.4,
-        "temp_min_f": 31.1,
-        "wind_max_mph": 15.7,
-        "wind_gust_max_mph": 34.2,
-        "wind_dir_deg": 314,
+        "precip_prob_pct": 46,
+        "temp_max_f": 42.6,
+        "temp_min_f": 32.7,
+        "wind_max_mph": 14.8,
+        "wind_gust_max_mph": 24.6,
+        "wind_dir_deg": 324,
         "wind_dir_compass": "NW"
       },
       {
@@ -264,12 +264,12 @@
         "rain_sum_in": 0.0,
         "snowfall_sum_cm": 0.0,
         "precip_prob_pct": 0,
-        "temp_max_f": 45.2,
-        "temp_min_f": 29.6,
-        "wind_max_mph": 9.2,
-        "wind_gust_max_mph": 17.2,
-        "wind_dir_deg": 317,
-        "wind_dir_compass": "NW"
+        "temp_max_f": 45.0,
+        "temp_min_f": 32.0,
+        "wind_max_mph": 9.8,
+        "wind_gust_max_mph": 20.4,
+        "wind_dir_deg": 327,
+        "wind_dir_compass": "NNW"
       },
       {
         "date": "2027-01-01",
@@ -280,33 +280,50 @@
         "rain_sum_mm": 0.0,
         "rain_sum_in": 0.0,
         "snowfall_sum_cm": 0.0,
-        "precip_prob_pct": 24,
-        "temp_max_f": 46.6,
-        "temp_min_f": 30.5,
-        "wind_max_mph": 5.4,
-        "wind_gust_max_mph": 6.0,
-        "wind_dir_deg": 204,
+        "precip_prob_pct": 9,
+        "temp_max_f": 46.5,
+        "temp_min_f": 31.1,
+        "wind_max_mph": 5.5,
+        "wind_gust_max_mph": 6.3,
+        "wind_dir_deg": 207,
         "wind_dir_compass": "SSW"
       },
       {
         "date": "2027-01-02",
         "weathercode": 51,
         "precip_type": "rain",
-        "precip_sum_mm": 1.4,
-        "precip_sum_in": 0.06,
-        "rain_sum_mm": 1.4,
-        "rain_sum_in": 0.06,
+        "precip_sum_mm": 0.3,
+        "precip_sum_in": 0.01,
+        "rain_sum_mm": 0.3,
+        "rain_sum_in": 0.01,
         "snowfall_sum_cm": 0.0,
-        "precip_prob_pct": 24,
-        "temp_max_f": 40.3,
-        "temp_min_f": 35.8,
-        "wind_max_mph": 5.6,
-        "wind_gust_max_mph": 21.5,
-        "wind_dir_deg": 311,
+        "precip_prob_pct": 16,
+        "temp_max_f": 43.3,
+        "temp_min_f": 31.4,
+        "wind_max_mph": 13.6,
+        "wind_gust_max_mph": 25.5,
+        "wind_dir_deg": 320,
         "wind_dir_compass": "NW"
       },
       {
         "date": "2027-01-03",
+        "weathercode": 0,
+        "precip_type": "none",
+        "precip_sum_mm": 0.0,
+        "precip_sum_in": 0.0,
+        "rain_sum_mm": 0.0,
+        "rain_sum_in": 0.0,
+        "snowfall_sum_cm": 0.0,
+        "precip_prob_pct": 4,
+        "temp_max_f": 43.2,
+        "temp_min_f": 29.3,
+        "wind_max_mph": 11.0,
+        "wind_gust_max_mph": 22.8,
+        "wind_dir_deg": 333,
+        "wind_dir_compass": "NNW"
+      },
+      {
+        "date": "2027-01-04",
         "weathercode": 3,
         "precip_type": "none",
         "precip_sum_mm": 0.0,
@@ -314,30 +331,13 @@
         "rain_sum_mm": 0.0,
         "rain_sum_in": 0.0,
         "snowfall_sum_cm": 0.0,
-        "precip_prob_pct": 6,
-        "temp_max_f": 42.5,
-        "temp_min_f": 29.0,
-        "wind_max_mph": 6.8,
-        "wind_gust_max_mph": 14.5,
-        "wind_dir_deg": 3,
-        "wind_dir_compass": "N"
-      },
-      {
-        "date": "2027-01-04",
-        "weathercode": 75,
-        "precip_type": "snow",
-        "precip_sum_mm": 8.0,
-        "precip_sum_in": 0.31,
-        "rain_sum_mm": 0.6,
-        "rain_sum_in": 0.02,
-        "snowfall_sum_cm": 5.18,
-        "precip_prob_pct": 23,
-        "temp_max_f": 38.5,
-        "temp_min_f": 28.8,
-        "wind_max_mph": 6.6,
-        "wind_gust_max_mph": 7.4,
-        "wind_dir_deg": 91,
-        "wind_dir_compass": "E"
+        "precip_prob_pct": 21,
+        "temp_max_f": 43.9,
+        "temp_min_f": 28.1,
+        "wind_max_mph": 4.2,
+        "wind_gust_max_mph": 3.6,
+        "wind_dir_deg": 31,
+        "wind_dir_compass": "NNE"
       }
     ]
   },
@@ -349,36 +349,36 @@
       {
         "date": "2026-12-29",
         "precip_type": "rain",
-        "precip_in": 0.13,
+        "precip_in": 0.11,
         "precip_prob_pct": 82,
-        "temp_max_f": 46,
-        "temp_min_f": 35,
+        "temp_max_f": 45,
+        "temp_min_f": 38.3,
         "temp_max_source": "nws",
-        "temp_min_source": "nws",
-        "om_temp_max_f": 45.0,
-        "om_temp_min_f": 36.3,
-        "frost_low_f": 32,
+        "temp_min_source": "open-meteo",
+        "om_temp_max_f": 45.3,
+        "om_temp_min_f": 38.3,
+        "frost_low_f": 35.3,
         "farm_low_allowance_f": 3,
         "wind_max_mph": 18.8,
         "wind_gust_max_mph": 40.3,
         "frost": true,
-        "freeze": true
+        "freeze": false
       },
       {
         "date": "2026-12-30",
         "precip_type": "rain",
-        "precip_in": 0.09,
-        "precip_prob_pct": 60,
-        "temp_max_f": 44,
+        "precip_in": 0.03,
+        "precip_prob_pct": 46,
+        "temp_max_f": 45,
         "temp_min_f": 33,
         "temp_max_source": "nws",
         "temp_min_source": "nws",
-        "om_temp_max_f": 44.4,
-        "om_temp_min_f": 31.1,
+        "om_temp_max_f": 42.6,
+        "om_temp_min_f": 32.7,
         "frost_low_f": 30,
         "farm_low_allowance_f": 3,
-        "wind_max_mph": 15.7,
-        "wind_gust_max_mph": 34.2,
+        "wind_max_mph": 14.8,
+        "wind_gust_max_mph": 24.6,
         "frost": true,
         "freeze": true
       },
@@ -387,25 +387,25 @@
         "precip_type": "none",
         "precip_in": 0.0,
         "precip_prob_pct": 0,
-        "temp_max_f": 45,
+        "temp_max_f": 46,
         "temp_min_f": 28,
         "temp_max_source": "nws",
         "temp_min_source": "nws",
-        "om_temp_max_f": 45.2,
-        "om_temp_min_f": 29.6,
+        "om_temp_max_f": 45.0,
+        "om_temp_min_f": 32.0,
         "frost_low_f": 25,
         "farm_low_allowance_f": 3,
-        "wind_max_mph": 9.2,
-        "wind_gust_max_mph": 17.2,
+        "wind_max_mph": 9.8,
+        "wind_gust_max_mph": 20.4,
         "frost": true,
         "freeze": true
       }
     ],
-    "precip_total_in": 0.22,
+    "precip_total_in": 0.14,
     "any_frost": true,
     "any_freeze": true,
     "max_wind_gust_mph": 40.3,
-    "narrative": "3-day outlook: 0.22 in rain expected, gusts to 40 mph, FREEZE possible."
+    "narrative": "3-day outlook: 0.14 in rain expected, gusts to 40 mph, FREEZE possible."
   },
   "wind_today": {
     "source": "Open-Meteo",
@@ -413,70 +413,62 @@
     "periods": [
       {
         "period": "morning",
-        "from_deg": 315,
+        "from_deg": 306,
         "from_compass": "NW",
         "from_word": "northwest",
-        "avg_speed_mph": 10.9,
-        "max_gust_mph": 23.9
+        "avg_speed_mph": 9.8,
+        "max_gust_mph": 30.6
       },
       {
         "period": "afternoon",
-        "from_deg": 316,
+        "from_deg": 319,
         "from_compass": "NW",
         "from_word": "northwest",
-        "avg_speed_mph": 8.0,
-        "max_gust_mph": 15.4
+        "avg_speed_mph": 7.5,
+        "max_gust_mph": 14.1
       },
       {
         "period": "evening",
-        "from_deg": 321,
-        "from_compass": "NW",
+        "from_deg": 327,
+        "from_compass": "NNW",
         "from_word": "northwest",
-        "avg_speed_mph": 8.4,
-        "max_gust_mph": 17.9
+        "avg_speed_mph": 8.5,
+        "max_gust_mph": 17.4
       }
     ],
-    "narrative": "Winds from the northwest around 11 mph this morning (gusting to 24), staying out of the northwest around 8 mph in the afternoon, staying out of the northwest around 8 mph in the evening."
+    "narrative": "Winds from the northwest around 10 mph this morning (gusting to 31), staying out of the northwest around 8 mph in the afternoon, staying out of the northwest around 8 mph in the evening."
   },
   "nws_alerts": {
     "source": "api.weather.gov",
-    "active_count": 1,
-    "alerts": [
-      {
-        "event": "Flood Warning",
-        "severity": "Severe",
-        "headline": "Flood Warning issued December 29 at 2:56AM EST until December 30 at 5:00PM EST by NWS Baltimore MD/Washington DC",
-        "onset": "2026-12-29T17:48:00-05:00",
-        "ends": "2026-12-30T17:00:00-05:00"
-      }
-    ],
+    "active_count": 0,
+    "alerts": [],
     "frost_or_freeze_active": false,
-    "test_messages_filtered": 0
+    "test_messages_filtered": 1
   },
   "nws_forecast": {
     "source": "api.weather.gov",
-    "period": "Overnight",
-    "short": "Mostly Clear",
-    "detailed": "Mostly clear, with a low around 35. Northwest wind around 14 mph, with gusts as high as 25 mph.",
-    "temp_f": 35,
-    "is_daytime": false,
+    "period": "This Afternoon",
+    "short": "Slight Chance Light Rain",
+    "detailed": "A slight chance of rain after 5pm. Cloudy, with a high near 45. Northwest wind around 6 mph. Chance of precipitation is 20%.",
+    "temp_f": 45,
+    "is_daytime": true,
     "next": {
-      "period": "Tuesday",
-      "short": "Partly Sunny",
-      "detailed": "Partly sunny, with a high near 46. Northwest wind 6 to 12 mph, with gusts as high as 23 mph.",
-      "temp_f": 46
+      "period": "Tonight",
+      "short": "Light Rain",
+      "detailed": "Rain before 4am. Mostly cloudy, with a low around 33. Northwest wind 6 to 10 mph, with gusts as high as 21 mph. Chance of precipitation is 100%. New rainfall amounts between a tenth and quarter of an inch possible.",
+      "temp_f": 33
     },
     "days": {
       "2026-12-29": {
-        "high": 46,
-        "low": 35
+        "high": 45,
+        "low": null
       },
       "2026-12-30": {
-        "high": 44,
+        "high": 45,
         "low": 33
       },
       "2026-12-31": {
-        "high": 45,
+        "high": 46,
         "low": 28
       },
       "2027-01-01": {
@@ -484,27 +476,31 @@
         "low": 27
       },
       "2027-01-02": {
-        "high": 43,
-        "low": 31
+        "high": 46,
+        "low": 33
       },
       "2027-01-03": {
-        "high": 43,
-        "low": 26
+        "high": 45,
+        "low": 27
       },
       "2027-01-04": {
-        "high": 45,
-        "low": 23
+        "high": 44,
+        "low": 25
+      },
+      "2027-01-05": {
+        "high": null,
+        "low": 30
       }
     }
   },
   "uv_index": {
     "source": "open-meteo (daily peak + crossings), currentuvindex.com (current)",
     "timezone": "America/New_York",
-    "current_uvi": 0,
+    "current_uvi": 0.1,
     "above_3_time_et": null,
     "below_3_time_et": null,
-    "peak_uvi": 2.65,
-    "peak_time_et": "12:24 PM",
+    "peak_uvi": 2.6,
+    "peak_time_et": "12:20 PM",
     "peak_source": "open-meteo hourly uv_index",
     "sanity_check_passed": null,
     "tomorrow": {
@@ -517,277 +513,205 @@
       "above_3_iso": null,
       "below_3_iso": null
     },
-    "peak_time_iso": "2026-12-29T12:24-05:00",
+    "peak_time_iso": "2026-12-29T12:20-05:00",
     "peak_time_precision": "vertex of a parabola through the peak hour and its neighbours; the VALUE is the sampled or daily maximum, only the TIME is interpolated"
   },
   "hourly_ahead": {
     "source": "Open-Meteo",
-    "generated_et": "2026-12-29T04:36:01-05:00",
+    "generated_et": "2026-12-29T16:35:48-05:00",
     "note": "From the run time to the end of tomorrow. Filter to hours after the moment you are reading, not after generated_et.",
     "hours": [
       {
-        "t": "2026-12-29T04:00-05:00",
-        "temp_f": 38.1,
-        "uv": 0.0,
-        "dew_f": 33.6
-      },
-      {
-        "t": "2026-12-29T05:00-05:00",
-        "temp_f": 37.6,
-        "uv": 0.0,
-        "dew_f": 33.2
-      },
-      {
-        "t": "2026-12-29T06:00-05:00",
-        "temp_f": 37.1,
-        "uv": 0.0,
-        "dew_f": 32.7
-      },
-      {
-        "t": "2026-12-29T07:00-05:00",
-        "temp_f": 36.8,
-        "uv": 0.0,
-        "dew_f": 32.1
-      },
-      {
-        "t": "2026-12-29T08:00-05:00",
-        "temp_f": 36.4,
-        "uv": 0.05,
-        "dew_f": 32.9
-      },
-      {
-        "t": "2026-12-29T09:00-05:00",
-        "temp_f": 39.4,
-        "uv": 0.55,
-        "dew_f": 35.3
-      },
-      {
-        "t": "2026-12-29T10:00-05:00",
-        "temp_f": 41.5,
-        "uv": 1.35,
-        "dew_f": 36.7
-      },
-      {
-        "t": "2026-12-29T11:00-05:00",
-        "temp_f": 43.2,
-        "uv": 2.15,
-        "dew_f": 38.1
-      },
-      {
-        "t": "2026-12-29T12:00-05:00",
-        "temp_f": 43.9,
-        "uv": 2.65,
-        "dew_f": 38.8
-      },
-      {
-        "t": "2026-12-29T13:00-05:00",
-        "temp_f": 44.7,
-        "uv": 2.6,
-        "dew_f": 39.2
-      },
-      {
-        "t": "2026-12-29T14:00-05:00",
-        "temp_f": 45.0,
-        "uv": 2.0,
-        "dew_f": 39.8
-      },
-      {
-        "t": "2026-12-29T15:00-05:00",
-        "temp_f": 44.7,
-        "uv": 1.25,
-        "dew_f": 39.9
-      },
-      {
         "t": "2026-12-29T16:00-05:00",
-        "temp_f": 44.2,
-        "uv": 0.55,
-        "dew_f": 40.0
+        "temp_f": 43.9,
+        "uv": 0.45,
+        "dew_f": 38.5
       },
       {
         "t": "2026-12-29T17:00-05:00",
-        "temp_f": 43.0,
+        "temp_f": 42.9,
         "uv": 0.05,
-        "dew_f": 39.4
+        "dew_f": 39.0
       },
       {
         "t": "2026-12-29T18:00-05:00",
-        "temp_f": 42.5,
+        "temp_f": 42.6,
         "uv": 0.0,
-        "dew_f": 39.2
+        "dew_f": 39.6
       },
       {
         "t": "2026-12-29T19:00-05:00",
-        "temp_f": 41.9,
+        "temp_f": 42.3,
+        "uv": 0.0,
+        "dew_f": 39.8
+      },
+      {
+        "t": "2026-12-29T20:00-05:00",
+        "temp_f": 41.7,
         "uv": 0.0,
         "dew_f": 38.9
       },
       {
-        "t": "2026-12-29T20:00-05:00",
-        "temp_f": 41.6,
-        "uv": 0.0,
-        "dew_f": 39.4
-      },
-      {
         "t": "2026-12-29T21:00-05:00",
-        "temp_f": 40.5,
+        "temp_f": 40.8,
         "uv": 0.0,
-        "dew_f": 38.3
+        "dew_f": 38.4
       },
       {
         "t": "2026-12-29T22:00-05:00",
-        "temp_f": 39.4,
+        "temp_f": 39.9,
         "uv": 0.0,
-        "dew_f": 37.5
+        "dew_f": 38.0
       },
       {
         "t": "2026-12-29T23:00-05:00",
-        "temp_f": 38.2,
+        "temp_f": 39.0,
         "uv": 0.0,
-        "dew_f": 36.9
+        "dew_f": 37.4
       },
       {
         "t": "2026-12-30T00:00-05:00",
-        "temp_f": 37.1,
+        "temp_f": 38.3,
         "uv": 0.0,
-        "dew_f": 36.3
+        "dew_f": 37.0
       },
       {
         "t": "2026-12-30T01:00-05:00",
-        "temp_f": 36.7,
+        "temp_f": 38.4,
         "uv": 0.0,
-        "dew_f": 35.9
+        "dew_f": 36.8
       },
       {
         "t": "2026-12-30T02:00-05:00",
-        "temp_f": 37.2,
+        "temp_f": 38.1,
         "uv": 0.0,
-        "dew_f": 35.7
+        "dew_f": 36.6
       },
       {
         "t": "2026-12-30T03:00-05:00",
-        "temp_f": 36.7,
+        "temp_f": 38.1,
         "uv": 0.0,
-        "dew_f": 35.1
+        "dew_f": 36.0
       },
       {
         "t": "2026-12-30T04:00-05:00",
-        "temp_f": 37.2,
+        "temp_f": 37.3,
         "uv": 0.0,
-        "dew_f": 35.3
+        "dew_f": 35.2
       },
       {
         "t": "2026-12-30T05:00-05:00",
-        "temp_f": 36.3,
+        "temp_f": 37.2,
         "uv": 0.0,
-        "dew_f": 33.4
+        "dew_f": 34.9
       },
       {
         "t": "2026-12-30T06:00-05:00",
-        "temp_f": 35.3,
+        "temp_f": 37.4,
         "uv": 0.0,
-        "dew_f": 32.3
+        "dew_f": 34.8
       },
       {
         "t": "2026-12-30T07:00-05:00",
-        "temp_f": 36.4,
+        "temp_f": 37.6,
         "uv": 0.0,
-        "dew_f": 32.6
+        "dew_f": 34.7
       },
       {
         "t": "2026-12-30T08:00-05:00",
-        "temp_f": 35.1,
+        "temp_f": 37.4,
         "uv": 0.05,
-        "dew_f": 31.3
+        "dew_f": 33.9
       },
       {
         "t": "2026-12-30T09:00-05:00",
-        "temp_f": 37.6,
+        "temp_f": 38.5,
         "uv": 0.5,
-        "dew_f": 32.3
+        "dew_f": 34.7
       },
       {
         "t": "2026-12-30T10:00-05:00",
-        "temp_f": 39.2,
+        "temp_f": 40.1,
         "uv": 1.3,
-        "dew_f": 33.3
+        "dew_f": 35.1
       },
       {
         "t": "2026-12-30T11:00-05:00",
         "temp_f": 40.8,
         "uv": 2.1,
-        "dew_f": 33.8
+        "dew_f": 34.4
       },
       {
         "t": "2026-12-30T12:00-05:00",
-        "temp_f": 42.2,
+        "temp_f": 41.3,
         "uv": 2.65,
-        "dew_f": 33.8
-      },
-      {
-        "t": "2026-12-30T13:00-05:00",
-        "temp_f": 43.5,
-        "uv": 2.75,
         "dew_f": 34.0
       },
       {
+        "t": "2026-12-30T13:00-05:00",
+        "temp_f": 42.0,
+        "uv": 2.75,
+        "dew_f": 34.3
+      },
+      {
         "t": "2026-12-30T14:00-05:00",
-        "temp_f": 44.3,
+        "temp_f": 42.6,
         "uv": 2.4,
-        "dew_f": 32.9
+        "dew_f": 34.2
       },
       {
         "t": "2026-12-30T15:00-05:00",
-        "temp_f": 44.2,
+        "temp_f": 42.5,
         "uv": 1.7,
-        "dew_f": 33.5
+        "dew_f": 33.4
       },
       {
         "t": "2026-12-30T16:00-05:00",
-        "temp_f": 42.6,
+        "temp_f": 40.8,
         "uv": 0.85,
-        "dew_f": 35.9
+        "dew_f": 33.1
       },
       {
         "t": "2026-12-30T17:00-05:00",
-        "temp_f": 39.0,
+        "temp_f": 37.8,
         "uv": 0.15,
-        "dew_f": 32.3
+        "dew_f": 32.2
       },
       {
         "t": "2026-12-30T18:00-05:00",
-        "temp_f": 37.0,
+        "temp_f": 36.0,
         "uv": 0.0,
-        "dew_f": 30.1
+        "dew_f": 31.3
       },
       {
         "t": "2026-12-30T19:00-05:00",
-        "temp_f": 35.5,
+        "temp_f": 35.1,
         "uv": 0.0,
-        "dew_f": 28.4
+        "dew_f": 29.5
       },
       {
         "t": "2026-12-30T20:00-05:00",
-        "temp_f": 34.8,
+        "temp_f": 34.1,
         "uv": 0.0,
-        "dew_f": 26.0
+        "dew_f": 29.2
       },
       {
         "t": "2026-12-30T21:00-05:00",
-        "temp_f": 34.1,
+        "temp_f": 33.4,
         "uv": 0.0,
-        "dew_f": 25.0
+        "dew_f": 28.8
       },
       {
         "t": "2026-12-30T22:00-05:00",
-        "temp_f": 33.4,
+        "temp_f": 32.9,
         "uv": 0.0,
-        "dew_f": 24.3
+        "dew_f": 28.0
       },
       {
         "t": "2026-12-30T23:00-05:00",
-        "temp_f": 32.7,
+        "temp_f": 32.8,
         "uv": 0.0,
-        "dew_f": 23.6
+        "dew_f": 27.9
       }
     ]
   },
